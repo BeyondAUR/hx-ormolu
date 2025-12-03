@@ -2,7 +2,7 @@
 
 _name=ormolu
 pkgname=hx-ormolu
-pkgver=0.8.0.1
+pkgver=0.8.0.2
 pkgrel=1
 pkgdesc="A formatter for Haskell source code"
 url="https://github.com/tweag/ormolu"
