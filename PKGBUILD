@@ -2,7 +2,7 @@
 
 _name=ormolu
 pkgname=hx-ormolu
-pkgver=0.8.0.2
+pkgver=0.8.1.1
 pkgrel=1
 pkgdesc="A formatter for Haskell source code"
 url="https://github.com/tweag/ormolu"
@@ -14,9 +14,9 @@ replaces=('ormolu' 'haskell-ormolu')
 depends=()
 makedepends=('stack')
 source=("${_name}-${pkgver}.tar.gz::https://github.com/tweag/${_name}/archive/refs/tags/${pkgver}.tar.gz")
-sha256sums=('40d79a0e2ca0cdb8924d11de4cfdafa253ef82b91baf0b47388d61d749defb98')
+sha256sums=('cecdc204216a144eae756d6b16b89f71b52ce2120181614f1aa8c8f940e0c9b5')
 
-_stack_resolver=nightly-2025-01-15
+_stack_resolver=lts-24.6
 
 build() {
   cd "$srcdir/$_name-$pkgver"
